@@ -319,4 +319,4 @@ graph LR
   <img src="https://github-readme-stats.vercel.app/api?username=Tak1naa&show_icons=true&hide_border=true&theme=github_dark" alt="Tak1naa GitHub Stats" />
 </div>
 
-> 2026 · Zili Ying (Tak1naa)
+> 2026 · Tak1naa
