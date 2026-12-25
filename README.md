@@ -179,4 +179,4 @@ I contribute most effectively on teams that need an engineer who can:
 - [R&D Version (English)](./README.rnd.md) — System profile, Mermaid architecture maps, collapsible technical breakdowns, and full project matrix
 - [R&D 版本 (简体中文)](./README.rnd.zh-CN.md) — 极客 / 研发全景中文版
 
-> 2026 · Zili Ying (Tak1naa)
+> 2026 · Tak1naa
