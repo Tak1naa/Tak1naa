@@ -179,4 +179,4 @@
 - [R&D 中文版](./README.rnd.zh-CN.md) — 系统画像、Mermaid 架构图谱、可折叠工程细节与完整项目矩阵
 - [R&D Version (English)](./README.rnd.md) — 极客 / 研发全景英文版
 
-> 2026 · 应子立 (Tak1naa)
+> 2026 · Tak1naa
