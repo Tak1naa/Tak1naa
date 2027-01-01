@@ -40,6 +40,20 @@
 
 ---
 
+## GitHub 活跃度
+
+<p align="center">北半球 · 四季贡献日历</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-season-dark.svg">
+  <img alt="Northern Hemisphere 3D seasonal contribution graph" src="./profile-3d-contrib/profile-season-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-stats-dark.svg">
+  <img alt="GitHub activity, stars and language distribution" src="./profile-3d-contrib/profile-stats-light.svg" width="100%">
+</picture>
+
 <a id="profile"></a>
 
 ## 个人简介

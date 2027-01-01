@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" role="img">
+<title>GitHub activity and public repository statistics</title>
+<rect x="1" y="1" width="798" height="358" rx="14" fill="#0d1117" stroke="#30363d"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="24" y="34" font-size="22" fill="#e6edf3" font-weight="700" text-anchor="start">GitHub activity</text>
+<text x="776" y="32" font-size="15" fill="#9da7b3" font-weight="500" text-anchor="end">★ 4 stars · 13 public repos</text>
+<text x="24" y="57" font-size="14" fill="#9da7b3" font-weight="400" text-anchor="start">162 contributions in the last year</text>
+<rect x="32" y="143" width="39" height="2" rx="4" fill="#3fb950"><title>26/02: 0</title></rect>
+<text x="51" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/02</text>
+<rect x="94" y="99" width="39" height="46" rx="4" fill="#3fb950"><title>26/03: 19</title></rect>
+<text x="113" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/03</text>
+<rect x="156" y="133" width="39" height="12" rx="4" fill="#3fb950"><title>26/04: 5</title></rect>
+<text x="175" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/04</text>
+<rect x="218" y="92" width="39" height="53" rx="4" fill="#3fb950"><title>26/05: 22</title></rect>
+<text x="237" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/05</text>
+<rect x="280" y="131" width="39" height="14" rx="4" fill="#3fb950"><title>26/06: 6</title></rect>
+<text x="299" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/06</text>
+<rect x="342" y="131" width="39" height="14" rx="4" fill="#3fb950"><title>26/07: 6</title></rect>
+<text x="361" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/07</text>
+<rect x="404" y="87" width="39" height="58" rx="4" fill="#3fb950"><title>26/08: 24</title></rect>
+<text x="423" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/08</text>
+<rect x="466" y="143" width="39" height="2" rx="4" fill="#3fb950"><title>26/09: 1</title></rect>
+<text x="485" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/09</text>
+<rect x="528" y="75" width="39" height="70" rx="4" fill="#3fb950"><title>26/10: 29</title></rect>
+<text x="547" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/10</text>
+<rect x="590" y="89" width="39" height="56" rx="4" fill="#3fb950"><title>26/11: 23</title></rect>
+<text x="609" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/11</text>
+<rect x="652" y="80" width="39" height="65" rx="4" fill="#3fb950"><title>26/12: 27</title></rect>
+<text x="671" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/12</text>
+<rect x="714" y="143" width="39" height="2" rx="4" fill="#3fb950"><title>27/01: 0</title></rect>
+<text x="733" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">27/01</text>
+<path d="M24 181 H776" stroke="#30363d"/>
+<text x="24" y="211" font-size="22" fill="#e6edf3" font-weight="700" text-anchor="start">Languages</text>
+<text x="24" y="232" font-size="13" fill="#9da7b3" font-weight="400" text-anchor="start">By bytes in owned public non-fork repositories</text>
+<rect x="24.00" y="247" width="189.76" height="14" fill="#58a6ff"><title>Rust: 25.2%</title></rect>
+<circle cx="29" cy="287" r="5" fill="#58a6ff"/>
+<text x="41" y="292" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Rust  25.2%</text>
+<rect x="213.76" y="247" width="152.96" height="14" fill="#3fb950"><title>Python: 20.3%</title></rect>
+<circle cx="279" cy="287" r="5" fill="#3fb950"/>
+<text x="291" y="292" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Python  20.3%</text>
+<rect x="366.72" y="247" width="133.01" height="14" fill="#d29922"><title>TypeScript: 17.7%</title></rect>
+<circle cx="529" cy="287" r="5" fill="#d29922"/>
+<text x="541" y="292" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">TypeScript  17.7%</text>
+<rect x="499.73" y="247" width="110.98" height="14" fill="#a371f7"><title>Java: 14.8%</title></rect>
+<circle cx="29" cy="317" r="5" fill="#a371f7"/>
+<text x="41" y="322" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Java  14.8%</text>
+<rect x="610.70" y="247" width="58.30" height="14" fill="#f778ba"><title>JavaScript: 7.8%</title></rect>
+<circle cx="279" cy="317" r="5" fill="#f778ba"/>
+<text x="291" y="322" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">JavaScript  7.8%</text>
+<rect x="669.00" y="247" width="107.00" height="14" fill="#8b949e"><title>Other: 14.2%</title></rect>
+<circle cx="529" cy="317" r="5" fill="#8b949e"/>
+<text x="541" y="322" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Other  14.2%</text>
+</g>
+</svg>
