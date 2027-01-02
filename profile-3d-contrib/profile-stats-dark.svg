@@ -4,7 +4,7 @@
 <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
 <text x="24" y="34" font-size="22" fill="#e6edf3" font-weight="700" text-anchor="start">GitHub activity</text>
 <text x="776" y="32" font-size="15" fill="#9da7b3" font-weight="500" text-anchor="end">★ 4 stars · 13 public repos</text>
-<text x="24" y="57" font-size="14" fill="#9da7b3" font-weight="400" text-anchor="start">163 contributions in the last year</text>
+<text x="24" y="57" font-size="14" fill="#9da7b3" font-weight="400" text-anchor="start">168 contributions in the last year</text>
 <rect x="32" y="143" width="39" height="2" rx="4" fill="#3fb950"><title>26/02: 0</title></rect>
 <text x="51" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/02</text>
 <rect x="94" y="99" width="39" height="46" rx="4" fill="#3fb950"><title>26/03: 19</title></rect>
@@ -27,27 +27,27 @@
 <text x="609" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/11</text>
 <rect x="652" y="80" width="39" height="65" rx="4" fill="#3fb950"><title>26/12: 27</title></rect>
 <text x="671" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">26/12</text>
-<rect x="714" y="143" width="39" height="2" rx="4" fill="#3fb950"><title>27/01: 1</title></rect>
+<rect x="714" y="131" width="39" height="14" rx="4" fill="#3fb950"><title>27/01: 6</title></rect>
 <text x="733" y="161" font-size="10" fill="#9da7b3" font-weight="400" text-anchor="middle">27/01</text>
 <path d="M24 181 H776" stroke="#30363d"/>
 <text x="24" y="211" font-size="22" fill="#e6edf3" font-weight="700" text-anchor="start">Languages</text>
 <text x="24" y="232" font-size="13" fill="#9da7b3" font-weight="400" text-anchor="start">By bytes in owned public non-fork repositories</text>
-<rect x="24.00" y="247" width="189.53" height="14" fill="#58a6ff"><title>Rust: 25.2%</title></rect>
+<rect x="24.00" y="247" width="188.52" height="14" fill="#58a6ff"><title>Rust: 25.1%</title></rect>
 <circle cx="29" cy="287" r="5" fill="#58a6ff"/>
-<text x="41" y="292" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Rust  25.2%</text>
-<rect x="213.53" y="247" width="153.69" height="14" fill="#3fb950"><title>Python: 20.4%</title></rect>
+<text x="41" y="292" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Rust  25.1%</text>
+<rect x="212.52" y="247" width="152.88" height="14" fill="#3fb950"><title>Python: 20.3%</title></rect>
 <circle cx="279" cy="287" r="5" fill="#3fb950"/>
-<text x="291" y="292" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Python  20.4%</text>
-<rect x="367.22" y="247" width="132.85" height="14" fill="#d29922"><title>TypeScript: 17.7%</title></rect>
+<text x="291" y="292" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Python  20.3%</text>
+<rect x="365.40" y="247" width="132.34" height="14" fill="#d29922"><title>TypeScript: 17.6%</title></rect>
 <circle cx="529" cy="287" r="5" fill="#d29922"/>
-<text x="541" y="292" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">TypeScript  17.7%</text>
-<rect x="500.07" y="247" width="110.84" height="14" fill="#a371f7"><title>Java: 14.7%</title></rect>
+<text x="541" y="292" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">TypeScript  17.6%</text>
+<rect x="497.73" y="247" width="110.25" height="14" fill="#a371f7"><title>Java: 14.7%</title></rect>
 <circle cx="29" cy="317" r="5" fill="#a371f7"/>
 <text x="41" y="322" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Java  14.7%</text>
-<rect x="610.91" y="247" width="58.22" height="14" fill="#f778ba"><title>JavaScript: 7.7%</title></rect>
+<rect x="607.98" y="247" width="61.20" height="14" fill="#f778ba"><title>JavaScript: 8.1%</title></rect>
 <circle cx="279" cy="317" r="5" fill="#f778ba"/>
-<text x="291" y="322" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">JavaScript  7.7%</text>
-<rect x="669.13" y="247" width="106.87" height="14" fill="#8b949e"><title>Other: 14.2%</title></rect>
+<text x="291" y="322" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">JavaScript  8.1%</text>
+<rect x="669.18" y="247" width="106.82" height="14" fill="#8b949e"><title>Other: 14.2%</title></rect>
 <circle cx="529" cy="317" r="5" fill="#8b949e"/>
 <text x="541" y="322" font-size="14" fill="#e6edf3" font-weight="400" text-anchor="start">Other  14.2%</text>
 </g>
